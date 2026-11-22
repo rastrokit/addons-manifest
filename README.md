@@ -1,6 +1,6 @@
-# 🏪 Mr. Tick Addons Registry
+# 🏪 Rastro Addons Registry
 
-Repositório central do catálogo oficial de Addons (Plugins) para o **Mr. Tick App**.
+Repositório central do catálogo oficial de Addons (Plugins) para o **Rastro App**.
 
 ---
 
@@ -20,7 +20,7 @@ O catálogo recebe os manifestos publicados pelos addons e gera o índice que o 
                                                                                               │
                                                                                               ▼
                                                                               ┌────────────────────────────────┐
-                                                                              │    💻 Mr. Tick Desktop App     │
+                                                                              │    💻 Rastro Desktop App     │
                                                                               │  • Lê o index.json remoto      │
                                                                               │  • Exibe nova versão na Loja   │
                                                                               │  • Instalação com 1 clique     │

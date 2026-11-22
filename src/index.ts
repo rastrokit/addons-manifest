@@ -217,7 +217,7 @@ export default {
       // Validação de domínio de download (release pública .tladdon ou rota Plus oficial)
       const expectedReleasePrefix =
         `https://github.com/${ghInfo.owner}/${ghInfo.repo}/releases/download/`.toLowerCase()
-      const expectedPlusPrefix = `https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/${addonId.toLowerCase()}/versions/`
+      const expectedPlusPrefix = `https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/${addonId.toLowerCase()}/versions/`
       const lowerDownloadUrl = downloadUrl.toLowerCase()
       const isValidGithubRelease =
         lowerDownloadUrl.startsWith(expectedReleasePrefix) &&

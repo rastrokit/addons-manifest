@@ -8,7 +8,7 @@
     ],
     "author": "Gustavo Henrique",
     "shortDescription": "Claude theme with light and dark palettes",
-    "description": "Customize Mr. Tick with Claude colors while preserving the application's light and dark modes.",
+    "description": "Customize Rastro with Claude colors while preserving the application's light and dark modes.",
     "iconUrl": "https://raw.githubusercontent.com/Gustavohps10/claude-theme/main/icon.png",
     "sourceUrl": "https://github.com/Gustavohps10/claude-theme",
     "homepage": "https://github.com/Gustavohps10/claude-theme#readme",
@@ -373,9 +373,9 @@
       "auth",
       "watcher"
     ],
-    "author": "Mr. Tick",
+    "author": "Rastro",
     "shortDescription": "Captura automática de chamadas de voz e presença no Discord Desktop via IPC.",
-    "description": "Conector oficial Mr. Tick Plus para sincronizar status do timer e gerar sugestões automáticas de apontamento ao encerrar chamadas de voz no aplicativo Discord Desktop via IPC nativo e OAuth2 PKCE.",
+    "description": "Conector oficial Rastro Plus para sincronizar status do timer e gerar sugestões automáticas de apontamento ao encerrar chamadas de voz no aplicativo Discord Desktop via IPC nativo e OAuth2 PKCE.",
     "iconUrl": "https://mistertick.com/ui/temp-plugins-icons/discord.png",
     "sourceUrl": "https://github.com/rastrokit/discord-addon",
     "homepage": "https://mistertick.com",
@@ -386,7 +386,7 @@
       "plus"
     ],
     "tier": "plus",
-    "downloadUrl": "https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.6.1/download",
+    "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.6.1/download",
     "sha256": "3f3a0dec6aaaa4ebfe9ef1d5f4524cf00ad985488458e3f917b875f1b3d212c2",
     "size": 877698,
     "requiredApiVersion": ">=0.15.0",
@@ -397,7 +397,7 @@
     "packages": [
       {
         "version": "0.6.1",
-        "downloadUrl": "https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.6.1/download",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.6.1/download",
         "requiredApiVersion": ">=0.15.0",
         "releaseDate": "2026-11-17",
         "sha256": "3f3a0dec6aaaa4ebfe9ef1d5f4524cf00ad985488458e3f917b875f1b3d212c2",
@@ -408,7 +408,7 @@
       },
       {
         "version": "0.6.0",
-        "downloadUrl": "https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.6.0/download",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.6.0/download",
         "requiredApiVersion": ">=0.14.0",
         "releaseDate": "2026-11-05",
         "sha256": "a1dad10b820359dcfb1033d812c075007eca476e47f9f5ae814dfb528cce6979",
@@ -419,7 +419,7 @@
       },
       {
         "version": "0.5.1",
-        "downloadUrl": "https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.5.1/download",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.5.1/download",
         "requiredApiVersion": ">=0.13.0",
         "releaseDate": "2026-10-26",
         "sha256": "a203f46baaa688fa7215861d5210048f1e1f920872a7f19795f044f5df27ef75",
@@ -430,7 +430,7 @@
       },
       {
         "version": "0.5.0",
-        "downloadUrl": "https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.5.0/download",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.5.0/download",
         "requiredApiVersion": ">=0.12.0",
         "releaseDate": "2026-10-24",
         "sha256": "4fab64fac6bd5588138ea6919cdc0bee3d47920a04d9cc4424cd3e9cbdfb259d",
@@ -441,7 +441,7 @@
       },
       {
         "version": "0.4.0",
-        "downloadUrl": "https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.4.0/download",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.4.0/download",
         "requiredApiVersion": ">=0.11.0",
         "releaseDate": "2026-10-23",
         "sha256": "3338659228d6f5e2ac305a3fe39676afb1c079bf4e06de7398f3a669c3efed18",
@@ -452,7 +452,7 @@
       },
       {
         "version": "0.3.0",
-        "downloadUrl": "https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.3.0/download",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.3.0/download",
         "requiredApiVersion": ">=0.11.0",
         "releaseDate": "2026-10-22",
         "sha256": "f4631b54d2dc63e3ab8312d88c38e4ebd9cf8cf34773fe22fef427a1218def7c",
@@ -463,7 +463,7 @@
       },
       {
         "version": "0.2.0",
-        "downloadUrl": "https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.2.0/download",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.2.0/download",
         "requiredApiVersion": ">=0.9.0",
         "releaseDate": "2026-10-17",
         "sha256": "4aa0c44f0b2d51670b94ad0b6a85f5ffca88d4a59337ac385e6dc75734ccc2c1",
@@ -474,7 +474,7 @@
       },
       {
         "version": "0.1.0",
-        "downloadUrl": "https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.1.0/download",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.1.0/download",
         "requiredApiVersion": ">=0.9.0",
         "releaseDate": "2026-10-13",
         "sha256": "c123d510cdc7ca556a1dab4f05723aaac9bde9fb35a1eae3c73a90b676592714",
@@ -492,9 +492,9 @@
     "capabilities": [
       "theme"
     ],
-    "author": "Mr. Tick",
+    "author": "Rastro",
     "shortDescription": "Dracula theme with light and dark palettes",
-    "description": "Customize Mr. Tick with Dracula colors while preserving the application's light and dark modes.",
+    "description": "Customize Rastro with Dracula colors while preserving the application's light and dark modes.",
     "iconUrl": "https://raw.githubusercontent.com/rastrokit/dracula-theme/main/icon.png",
     "sourceUrl": "https://github.com/rastrokit/dracula-theme",
     "homepage": "https://github.com/rastrokit/dracula-theme#readme",
@@ -591,8 +591,8 @@
       "auth",
       "dataSource"
     ],
-    "author": "Mr. Tick",
-    "shortDescription": "Issues e apontamentos do Jira Cloud no Mr. Tick.",
+    "author": "Rastro",
+    "shortDescription": "Issues e apontamentos do Jira Cloud no Rastro.",
     "description": "Integração Jira Cloud com API token, leitura de issues e sincronização de worklogs. Em desenvolvimento; depende da evolução do SDK.",
     "iconUrl": "https://mistertick.com/ui/temp-plugins-icons/jira.png",
     "sourceUrl": "https://github.com/rastrokit/jira-addon",
@@ -603,7 +603,7 @@
       "plus"
     ],
     "tier": "plus",
-    "downloadUrl": "https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.3/download",
+    "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.3/download",
     "sha256": "11c787d01ca25f22e3020e9a55bb97fcb4626ffb250dea4937b246cf8d6fb39a",
     "size": 840571,
     "requiredApiVersion": ">=0.15.0",
@@ -614,7 +614,7 @@
     "packages": [
       {
         "version": "0.2.3",
-        "downloadUrl": "https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.3/download",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.3/download",
         "requiredApiVersion": ">=0.15.0",
         "releaseDate": "2026-11-17",
         "sha256": "11c787d01ca25f22e3020e9a55bb97fcb4626ffb250dea4937b246cf8d6fb39a",
@@ -625,7 +625,7 @@
       },
       {
         "version": "0.2.2",
-        "downloadUrl": "https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.2/download",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.2/download",
         "requiredApiVersion": ">=0.14.0",
         "releaseDate": "2026-11-05",
         "sha256": "aafb9a0d8ea01c768329fd362806a77afeba6aef71f4df871ef257f012b107dc",
@@ -636,7 +636,7 @@
       },
       {
         "version": "0.2.1",
-        "downloadUrl": "https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.1/download",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.1/download",
         "requiredApiVersion": ">=0.13.0",
         "releaseDate": "2026-10-26",
         "sha256": "b0c5fa3885eb26f1d8d0f37c7f9bae44dbd68c02c1e64f9db19b8857ae455b2b",
@@ -647,7 +647,7 @@
       },
       {
         "version": "0.2.0",
-        "downloadUrl": "https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.0/download",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.0/download",
         "requiredApiVersion": ">=0.13.0",
         "releaseDate": "2026-10-26",
         "sha256": "39a17f359c906687f926652190ac79e2b4c8a66be62d0e10a9c2e7bbad958156",
@@ -658,7 +658,7 @@
       },
       {
         "version": "0.1.0",
-        "downloadUrl": "https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.1.0/download",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.1.0/download",
         "requiredApiVersion": ">=0.13.0",
         "releaseDate": "2026-10-26",
         "sha256": "64859eac224cc549fd783bec55663b8d95cf70300d840b8f47dedd276ec86b6d",
