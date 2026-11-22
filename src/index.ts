@@ -4,6 +4,9 @@ export interface Env {
   GITHUB_REPO?: string
 }
 
+const OFFICIAL_GITHUB_OWNER = 'rastrokit'
+const OFFICIAL_ADDON_ID_PREFIX = 'mistertick-'
+
 function extractGitHubInfo(urlStr: string): { owner: string; repo: string } | null {
   try {
     const url = new URL(urlStr)
@@ -60,7 +63,7 @@ export default {
       return new Response(
         JSON.stringify({
           status: 'ok',
-          service: 'Mr. Tick Addons Marketplace Registry Worker',
+          service: 'Rastro Addons Marketplace Registry Worker',
           timestamp: new Date().toISOString(),
           version: '1.1.0-secure',
         }),
@@ -137,8 +140,13 @@ export default {
       }
 
       // 🔒 SEGURANÇA 2: Namespace Lock (addonId deve obrigatoriamente iniciar com o username/org do GitHub)
-      const expectedPrefix = `${ghInfo.owner.toLowerCase()}-`
-      if (!addonId.toLowerCase().startsWith(expectedPrefix)) {
+      const manifestOwner = ghInfo.owner.toLowerCase()
+      const isOfficialAddon = manifestOwner === OFFICIAL_GITHUB_OWNER
+      const expectedPrefix = `${manifestOwner}-`
+      const normalizedAddonId = addonId.toLowerCase()
+      const usesOfficialId =
+        isOfficialAddon && normalizedAddonId.startsWith(OFFICIAL_ADDON_ID_PREFIX)
+      if (!normalizedAddonId.startsWith(expectedPrefix) && !usesOfficialId) {
         return new Response(
           JSON.stringify({
             error: `Namespace inválido: o addonId '${addonId}' deve iniciar com o prefixo obrigatório '${expectedPrefix}' baseado no autor '${ghInfo.owner}'.`,
@@ -148,16 +156,15 @@ export default {
       }
 
       // 1. Faz o download do manifest.yaml a partir da URL oficial do repositório
-      const isOfficialMisterTick = ghInfo.owner.toLowerCase() === 'mistertick'
       const manifestHeaders: Record<string, string> = {
-        'User-Agent': 'Mistertick-Addons-Registry-Worker',
+        'User-Agent': 'Rastro-Addons-Registry-Worker',
       }
-      if (isOfficialMisterTick) {
+      if (isOfficialAddon) {
         manifestHeaders.Authorization = `Bearer ${env.GITHUB_PAT}`
       }
 
       let manifestRes = await fetch(manifestUrl, { headers: manifestHeaders })
-      if (!manifestRes.ok && isOfficialMisterTick) {
+      if (!manifestRes.ok && isOfficialAddon) {
         const ghApiRawUrl = `https://api.github.com/repos/${ghInfo.owner}/${ghInfo.repo}/contents/manifest.yaml`
         manifestRes = await fetch(ghApiRawUrl, {
           headers: {
@@ -207,16 +214,16 @@ export default {
         )
       }
 
-      // Validação de domínio de download (release pública .tladdon OU rota Plus oficial para org mistertick)
+      // Validação de domínio de download (release pública .tladdon ou rota Plus oficial)
       const expectedReleasePrefix =
         `https://github.com/${ghInfo.owner}/${ghInfo.repo}/releases/download/`.toLowerCase()
-      const expectedPlusPrefix = `https://mistertick-api.mistertick.workers.dev/catalog/plus-addons/${addonId.toLowerCase()}/versions/`
+      const expectedPlusPrefix = `https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/${addonId.toLowerCase()}/versions/`
       const lowerDownloadUrl = downloadUrl.toLowerCase()
       const isValidGithubRelease =
         lowerDownloadUrl.startsWith(expectedReleasePrefix) &&
         lowerDownloadUrl.endsWith('.tladdon')
       const isValidPlusDownload =
-        isOfficialMisterTick &&
+        isOfficialAddon &&
         lowerDownloadUrl.startsWith(expectedPlusPrefix) &&
         (lowerDownloadUrl.endsWith('/download') ||
           lowerDownloadUrl.endsWith('/download.tladdon'))
@@ -224,13 +231,13 @@ export default {
       if (!isValidGithubRelease && !isValidPlusDownload) {
         return new Response(
           JSON.stringify({
-            error: `downloadUrl não autorizada: o binário deve ser uma release oficial hospedada em '${expectedReleasePrefix}...' (.tladdon) ou uma rota Plus oficial da org mistertick.`,
+            error: `downloadUrl não autorizada: o binário deve ser uma release oficial hospedada em '${expectedReleasePrefix}...' (.tladdon) ou uma rota Plus oficial da org rastrokit.`,
           }),
           { headers: { 'Content-Type': 'application/json' }, status: 400 },
         )
       }
 
-      let owner = 'mistertick'
+      let owner = OFFICIAL_GITHUB_OWNER
       if (env.GITHUB_OWNER && env.GITHUB_OWNER.trim().length > 0) {
         owner = env.GITHUB_OWNER.trim()
       }

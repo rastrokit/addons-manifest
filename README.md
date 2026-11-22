@@ -11,7 +11,7 @@ O catálogo recebe os manifestos publicados pelos addons e gera o índice que o 
 ```text
 ┌────────────────────────────────┐       ┌────────────────────────────────┐       ┌────────────────────────────────┐
 │  📦 Repositório do Dev        │       │  ⚡ Cloudflare Ingestion Worker │       │  🏪 addons-manifest Repo       │
-│  (ex: redmine-plugin)          │       │  (mistertick.workers.dev)        │       │  (Este Repositório)            │
+│  (ex: redmine-plugin)          │       │  (rastrokit.workers.dev)        │       │  (Este Repositório)            │
 │                                │       │                                │       │                                │
 │ • Desenvolve com @mr-tick/sdk  │       │ • Recebe POST automático       │       │ • Salva em addons/<id>.yaml    │
 │ • Publica versão pelo CI       │──────>│ • Valida e extrai o manifesto  │──────>│ • generate-index.yml compila   │
@@ -81,7 +81,7 @@ A atualização da vitrine depende da conclusão dos workflows e da próxima con
 
 ## 🌐 Endpoint de Ingestão do Catálogo
 
-- **URL:** `https://addons-manifest.mistertick.workers.dev/`
+- **URL:** `https://addons-manifest.rastrokit.workers.dev/`
 - **Método:** `POST`
 - **Headers:** `Content-Type: application/json`
 - **Body:**

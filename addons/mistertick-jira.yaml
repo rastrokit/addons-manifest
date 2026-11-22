@@ -8,14 +8,14 @@ author: Mr. Tick
 shortDescription: Issues e apontamentos do Jira Cloud no Mr. Tick.
 description: Integração Jira Cloud com API token, leitura de issues e sincronização de worklogs. Em desenvolvimento; depende da evolução do SDK.
 iconUrl: https://mistertick.com/ui/temp-plugins-icons/jira.png
-sourceUrl: https://github.com/mistertick/jira-addon
+sourceUrl: https://github.com/rastrokit/jira-addon
 homepage: https://mistertick.com
 tags:
   - jira
   - cloud
   - plus
 tier: plus
-downloadUrl: https://mistertick-api.mistertick.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.3/download
+downloadUrl: https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.3/download
 sha256: 11c787d01ca25f22e3020e9a55bb97fcb4626ffb250dea4937b246cf8d6fb39a
 size: 840571
 requiredApiVersion: '>=0.15.0'
@@ -24,7 +24,7 @@ changelog:
   - Release 0.1.0
 packages:
   - version: 0.2.3
-    downloadUrl: https://mistertick-api.mistertick.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.3/download
+    downloadUrl: https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.3/download
     requiredApiVersion: '>=0.15.0'
     releaseDate: '2026-11-17'
     sha256: 11c787d01ca25f22e3020e9a55bb97fcb4626ffb250dea4937b246cf8d6fb39a
@@ -32,7 +32,7 @@ packages:
     changelog:
       - Release 0.1.0
   - version: 0.2.2
-    downloadUrl: https://mistertick-api.mistertick.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.2/download
+    downloadUrl: https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.2/download
     requiredApiVersion: '>=0.14.0'
     releaseDate: '2026-11-05'
     sha256: aafb9a0d8ea01c768329fd362806a77afeba6aef71f4df871ef257f012b107dc
@@ -40,7 +40,7 @@ packages:
     changelog:
       - Release 0.1.0
   - version: 0.2.1
-    downloadUrl: https://mistertick-api.mistertick.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.1/download
+    downloadUrl: https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.1/download
     requiredApiVersion: '>=0.13.0'
     releaseDate: '2026-10-26'
     sha256: b0c5fa3885eb26f1d8d0f37c7f9bae44dbd68c02c1e64f9db19b8857ae455b2b
@@ -48,7 +48,7 @@ packages:
     changelog:
       - Release 0.1.0
   - version: 0.2.0
-    downloadUrl: https://mistertick-api.mistertick.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.0/download
+    downloadUrl: https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.0/download
     requiredApiVersion: '>=0.13.0'
     releaseDate: '2026-10-26'
     sha256: 39a17f359c906687f926652190ac79e2b4c8a66be62d0e10a9c2e7bbad958156
@@ -56,7 +56,7 @@ packages:
     changelog:
       - Release 0.1.0
   - version: 0.1.0
-    downloadUrl: https://mistertick-api.mistertick.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.1.0/download
+    downloadUrl: https://mistertick-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.1.0/download
     requiredApiVersion: '>=0.13.0'
     releaseDate: '2026-10-26'
     sha256: 64859eac224cc549fd783bec55663b8d95cf70300d840b8f47dedd276ec86b6d
