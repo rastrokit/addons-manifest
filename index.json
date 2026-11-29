@@ -2,7 +2,7 @@
   {
     "id": "gustavohps10-claude",
     "name": "Claude Theme",
-    "version": "0.2.3",
+    "version": "0.2.4",
     "capabilities": [
       "theme"
     ],
@@ -19,18 +19,29 @@
       "light"
     ],
     "tier": "free",
-    "downloadUrl": "https://github.com/Gustavohps10/claude-theme/releases/download/v0.2.3/gustavohps10-claude-0.2.3.tladdon",
-    "requiredApiVersion": ">=0.15.0",
-    "releaseDate": "2026-11-17",
+    "downloadUrl": "https://github.com/Gustavohps10/claude-theme/releases/download/v0.2.4/gustavohps10-claude-0.2.4.tladdon",
+    "requiredApiVersion": ">=0.15.2",
+    "releaseDate": "2026-11-29",
     "changelog": [
       "Release 0.1.0"
     ],
     "packages": [
       {
+        "version": "0.2.4",
+        "requiredApiVersion": ">=0.15.2",
+        "releaseDate": "2026-11-29",
+        "downloadUrl": "https://github.com/Gustavohps10/claude-theme/releases/download/v0.2.4/gustavohps10-claude-0.2.4.tladdon",
+        "sha256": "3b52aa12c7e1a5adbd1a9c7beb7e5c751192c2eed73b7cd5108e2644e283fb04",
+        "size": 1748571,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
         "version": "0.2.3",
+        "downloadUrl": "https://github.com/Gustavohps10/claude-theme/releases/download/v0.2.3/gustavohps10-claude-0.2.3.tladdon",
         "requiredApiVersion": ">=0.15.0",
         "releaseDate": "2026-11-17",
-        "downloadUrl": "https://github.com/Gustavohps10/claude-theme/releases/download/v0.2.3/gustavohps10-claude-0.2.3.tladdon",
         "sha256": "0ce033e028d1c5fdd38e96803b0618c846389fcab729b3716954de74c7afa4d9",
         "size": 1748515,
         "changelog": [
@@ -94,8 +105,8 @@
       }
     ],
     "main": "dist/index.js",
-    "sha256": "0ce033e028d1c5fdd38e96803b0618c846389fcab729b3716954de74c7afa4d9",
-    "size": 1748515
+    "sha256": "3b52aa12c7e1a5adbd1a9c7beb7e5c751192c2eed73b7cd5108e2644e283fb04",
+    "size": 1748571
   },
   {
     "id": "gustavohps10-redmine",
@@ -368,7 +379,7 @@
   {
     "id": "mistertick-discord",
     "name": "Discord Presence",
-    "version": "0.6.1",
+    "version": "0.6.2",
     "capabilities": [
       "auth",
       "watcher"
@@ -386,15 +397,26 @@
       "plus"
     ],
     "tier": "plus",
-    "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.6.1/download",
-    "sha256": "3f3a0dec6aaaa4ebfe9ef1d5f4524cf00ad985488458e3f917b875f1b3d212c2",
-    "size": 877698,
-    "requiredApiVersion": ">=0.15.0",
-    "releaseDate": "2026-11-17",
+    "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.6.2/download",
+    "sha256": "7f50a6738d00892ca2adbb0e604b22880d422b49bf3c68626c7c358aa3b287b7",
+    "size": 877703,
+    "requiredApiVersion": ">=0.15.2",
+    "releaseDate": "2026-11-29",
     "changelog": [
       "Release 0.1.0"
     ],
     "packages": [
+      {
+        "version": "0.6.2",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.6.2/download",
+        "requiredApiVersion": ">=0.15.2",
+        "releaseDate": "2026-11-29",
+        "sha256": "7f50a6738d00892ca2adbb0e604b22880d422b49bf3c68626c7c358aa3b287b7",
+        "size": 877703,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
       {
         "version": "0.6.1",
         "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.6.1/download",
@@ -488,7 +510,7 @@
   {
     "id": "mistertick-dracula",
     "name": "Dracula",
-    "version": "0.3.3",
+    "version": "0.3.4",
     "capabilities": [
       "theme"
     ],
@@ -505,18 +527,29 @@
       "light"
     ],
     "tier": "free",
-    "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.3.3/mistertick-dracula-0.3.3.tladdon",
-    "requiredApiVersion": ">=0.15.0",
-    "releaseDate": "2026-11-17",
+    "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.3.4/mistertick-dracula-0.3.4.tladdon",
+    "requiredApiVersion": ">=0.15.2",
+    "releaseDate": "2026-11-29",
     "changelog": [
       "Release 0.1.0"
     ],
     "packages": [
       {
+        "version": "0.3.4",
+        "requiredApiVersion": ">=0.15.2",
+        "releaseDate": "2026-11-29",
+        "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.3.4/mistertick-dracula-0.3.4.tladdon",
+        "sha256": "997a2141f9b9fa4f7ca6fda44d91dd95793ccb368a35fbce5634ca635e1953e6",
+        "size": 22872,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
         "version": "0.3.3",
+        "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.3.3/mistertick-dracula-0.3.3.tladdon",
         "requiredApiVersion": ">=0.15.0",
         "releaseDate": "2026-11-17",
-        "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.3.3/mistertick-dracula-0.3.3.tladdon",
         "sha256": "b152ec81058542ab8e84fc1c6526b9773edd11392eef406b1ff511b4e7478f04",
         "size": 22808,
         "changelog": [
@@ -580,8 +613,8 @@
       }
     ],
     "main": "dist/index.js",
-    "sha256": "b152ec81058542ab8e84fc1c6526b9773edd11392eef406b1ff511b4e7478f04",
-    "size": 22808
+    "sha256": "997a2141f9b9fa4f7ca6fda44d91dd95793ccb368a35fbce5634ca635e1953e6",
+    "size": 22872
   },
   {
     "id": "mistertick-jira",
