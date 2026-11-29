@@ -13,7 +13,7 @@ O catálogo recebe os manifestos publicados pelos addons e gera o índice que o 
 │  📦 Repositório do Dev        │       │  ⚡ Cloudflare Ingestion Worker │       │  🏪 addons-manifest Repo       │
 │  (ex: redmine-plugin)          │       │  (rastrokit.workers.dev)        │       │  (Este Repositório)            │
 │                                │       │                                │       │                                │
-│ • Desenvolve com @mr-tick/sdk  │       │ • Recebe POST automático       │       │ • Salva em addons/<id>.yaml    │
+│ • Desenvolve com @rastrokit/sdk  │       │ • Recebe POST automático       │       │ • Salva em addons/<id>.yaml    │
 │ • Publica versão pelo CI       │──────>│ • Valida e extrai o manifesto  │──────>│ • generate-index.yml compila   │
 │ • CI gera release com .tladdon │       │ • Grava direto na branch main  │       │ • index.json atualizado no ar! │
 └────────────────────────────────┘       └────────────────────────────────┘       └────────────────────────────────┘
@@ -75,7 +75,7 @@ Use o processo de versão do repositório do addon. Nos addons oficiais, registr
 
 O processo de publicação precisa gerar o pacote `.tladdon`, disponibilizá-lo em uma Release do GitHub e enviar a URL do manifesto ao serviço abaixo. Consulte o workflow do addon de referência antes de configurar o seu.
 
-A atualização da vitrine depende da conclusão dos workflows e da próxima consulta do aplicativo ao catálogo. Não há prazo fixo de publicação. Para conhecer as funcionalidades que um addon pode oferecer, consulte o [SDK](https://mistertick.com/pt-br/docs).
+A atualização da vitrine depende da conclusão dos workflows e da próxima consulta do aplicativo ao catálogo. Não há prazo fixo de publicação. Para conhecer as funcionalidades que um addon pode oferecer, consulte o [SDK](https://www.rastrokit.dev/pt-br/docs).
 
 ---
 
