@@ -1,6 +1,6 @@
 id: mistertick-discord
 name: Discord Presence
-version: 0.6.1
+version: 0.6.2
 capabilities:
   - auth
   - watcher
@@ -16,14 +16,22 @@ tags:
   - voice
   - plus
 tier: plus
-downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.6.1/download
-sha256: 3f3a0dec6aaaa4ebfe9ef1d5f4524cf00ad985488458e3f917b875f1b3d212c2
-size: 877698
-requiredApiVersion: '>=0.15.0'
-releaseDate: '2026-11-17'
+downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.6.2/download
+sha256: 7f50a6738d00892ca2adbb0e604b22880d422b49bf3c68626c7c358aa3b287b7
+size: 877703
+requiredApiVersion: '>=0.15.2'
+releaseDate: '2026-11-29'
 changelog:
   - Release 0.1.0
 packages:
+  - version: 0.6.2
+    downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.6.2/download
+    requiredApiVersion: '>=0.15.2'
+    releaseDate: '2026-11-29'
+    sha256: 7f50a6738d00892ca2adbb0e604b22880d422b49bf3c68626c7c358aa3b287b7
+    size: 877703
+    changelog:
+      - Release 0.1.0
   - version: 0.6.1
     downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.6.1/download
     requiredApiVersion: '>=0.15.0'
