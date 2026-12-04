@@ -1,6 +1,6 @@
 id: mistertick-jira
 name: Jira Cloud
-version: 0.2.4
+version: 0.2.5
 capabilities:
   - auth
   - dataSource
@@ -15,14 +15,22 @@ tags:
   - cloud
   - plus
 tier: plus
-downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.4/download
-sha256: ce17d6595be688066e63296ee02f91098e1fd3648c00c77bfe17d281924738c1
-size: 840564
-requiredApiVersion: '>=0.15.2'
-releaseDate: '2026-11-29'
+downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.5/download
+sha256: dac35f70922ae1d55639571f36ec0bb9c17aa811dc2d295deb1f2f5e03a571db
+size: 840624
+requiredApiVersion: '>=0.16.0'
+releaseDate: '2026-12-04'
 changelog:
   - Release 0.1.0
 packages:
+  - version: 0.2.5
+    downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.5/download
+    requiredApiVersion: '>=0.16.0'
+    releaseDate: '2026-12-04'
+    sha256: dac35f70922ae1d55639571f36ec0bb9c17aa811dc2d295deb1f2f5e03a571db
+    size: 840624
+    changelog:
+      - Release 0.1.0
   - version: 0.2.4
     downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.2.4/download
     requiredApiVersion: '>=0.15.2'
