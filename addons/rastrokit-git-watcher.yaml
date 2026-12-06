@@ -1,6 +1,6 @@
 id: rastrokit-git-watcher
 name: Git Watcher
-version: 0.2.1
+version: 0.2.2
 tier: plus
 capabilities:
   - observer
@@ -17,11 +17,19 @@ tags:
   - plus
 requiredApiVersion: '>=0.17.0'
 main: dist/index.js
-downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-git-watcher/versions/0.2.1/download
+downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-git-watcher/versions/0.2.2/download
 releaseDate: '2026-12-06'
 changelog:
   - Release 0.2.0
 packages:
+  - version: 0.2.2
+    requiredApiVersion: '>=0.17.0'
+    releaseDate: '2026-12-06'
+    downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-git-watcher/versions/0.2.2/download
+    sha256: 20e75dd9a7fceb2c9ef9f4c59085dfdf27034dcc30dbd5d0aff212a6ded4ec52
+    size: 477260
+    changelog:
+      - Release 0.2.0
   - version: 0.2.1
     requiredApiVersion: '>=0.17.0'
     releaseDate: '2026-12-06'
@@ -38,5 +46,5 @@ packages:
     size: 476678
     changelog:
       - Release 0.2.0
-sha256: 347c1b6ee9a13bc6cec373ab81b76287a5510dbdf4b63383b32f954e1364c257
-size: 477249
+sha256: 20e75dd9a7fceb2c9ef9f4c59085dfdf27034dcc30dbd5d0aff212a6ded4ec52
+size: 477260
