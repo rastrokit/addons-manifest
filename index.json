@@ -423,10 +423,10 @@
   {
     "id": "mistertick-discord",
     "name": "Discord Presence",
-    "version": "0.7.0",
+    "version": "0.8.0",
     "capabilities": [
       "auth",
-      "watcher"
+      "observer"
     ],
     "author": "Rastro",
     "shortDescription": "Captura automática de chamadas de voz e presença no Discord Desktop via IPC.",
@@ -441,15 +441,26 @@
       "plus"
     ],
     "tier": "plus",
-    "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.7.0/download",
-    "sha256": "751ef4ecc6a8a1089b023dd4b5a028a3a773679ecb839ce39d50f63177a35e10",
-    "size": 882631,
-    "requiredApiVersion": ">=0.16.0",
-    "releaseDate": "2026-12-04",
+    "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.8.0/download",
+    "sha256": "822f0c6745b0aae0d7111dfc958124eefa6c27f903be35e744b0028d94b9d903",
+    "size": 883280,
+    "requiredApiVersion": ">=0.17.0",
+    "releaseDate": "2026-12-06",
     "changelog": [
       "Release 0.1.0"
     ],
     "packages": [
+      {
+        "version": "0.8.0",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.8.0/download",
+        "requiredApiVersion": ">=0.17.0",
+        "releaseDate": "2026-12-06",
+        "sha256": "822f0c6745b0aae0d7111dfc958124eefa6c27f903be35e744b0028d94b9d903",
+        "size": 883280,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
       {
         "version": "0.7.0",
         "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.7.0/download",
