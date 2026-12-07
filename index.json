@@ -2,7 +2,7 @@
   {
     "id": "gustavohps10-claude",
     "name": "Claude Theme",
-    "version": "0.3.0",
+    "version": "0.3.1",
     "capabilities": [
       "theme"
     ],
@@ -19,18 +19,29 @@
       "light"
     ],
     "tier": "free",
-    "downloadUrl": "https://github.com/Gustavohps10/claude-theme/releases/download/v0.3.0/gustavohps10-claude-0.3.0.tladdon",
-    "requiredApiVersion": ">=0.17.0",
-    "releaseDate": "2026-12-06",
+    "downloadUrl": "https://github.com/Gustavohps10/claude-theme/releases/download/v0.3.1/gustavohps10-claude-0.3.1.tladdon",
+    "requiredApiVersion": ">=0.18.0",
+    "releaseDate": "2026-12-07",
     "changelog": [
       "Release 0.1.0"
     ],
     "packages": [
       {
+        "version": "0.3.1",
+        "requiredApiVersion": ">=0.18.0",
+        "releaseDate": "2026-12-07",
+        "downloadUrl": "https://github.com/Gustavohps10/claude-theme/releases/download/v0.3.1/gustavohps10-claude-0.3.1.tladdon",
+        "sha256": "568857b793c228fab3d298c7f86a6f39d4a6afb1de68a0e7a94ff23b7db0d38c",
+        "size": 1748762,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
         "version": "0.3.0",
+        "downloadUrl": "https://github.com/Gustavohps10/claude-theme/releases/download/v0.3.0/gustavohps10-claude-0.3.0.tladdon",
         "requiredApiVersion": ">=0.17.0",
         "releaseDate": "2026-12-06",
-        "downloadUrl": "https://github.com/Gustavohps10/claude-theme/releases/download/v0.3.0/gustavohps10-claude-0.3.0.tladdon",
         "sha256": "e4c48af07ae43c0df43348a34e97ffee7cf03b1716b61202cfb9b23fe8ce3845",
         "size": 1748702,
         "changelog": [
@@ -127,13 +138,13 @@
       }
     ],
     "main": "dist/index.js",
-    "sha256": "e4c48af07ae43c0df43348a34e97ffee7cf03b1716b61202cfb9b23fe8ce3845",
-    "size": 1748702
+    "sha256": "568857b793c228fab3d298c7f86a6f39d4a6afb1de68a0e7a94ff23b7db0d38c",
+    "size": 1748762
   },
   {
     "id": "gustavohps10-redmine",
     "name": "Redmine",
-    "version": "0.13.0",
+    "version": "0.13.1",
     "capabilities": [
       "auth",
       "dataSource",
@@ -162,15 +173,26 @@
         "caption": "Screenshot 1"
       }
     ],
-    "downloadUrl": "https://github.com/Gustavohps10/redmine-plugin/releases/download/v0.13.0/gustavohps10-redmine-0.13.0.tladdon",
-    "sha256": "550989130e569012ca51c1d1f81a80495e461330e881b3d911337cc938a5c742",
-    "size": 1086074,
-    "requiredApiVersion": ">=0.17.0",
-    "releaseDate": "2026-12-06",
+    "downloadUrl": "https://github.com/Gustavohps10/redmine-plugin/releases/download/v0.13.1/gustavohps10-redmine-0.13.1.tladdon",
+    "sha256": "4d7677769661e6449d7a85a347242a34dd6cceaf800abc48eeb4b58238d0e0d0",
+    "size": 1086211,
+    "requiredApiVersion": ">=0.18.0",
+    "releaseDate": "2026-12-07",
     "changelog": [
       "Release 0.1.1"
     ],
     "packages": [
+      {
+        "version": "0.13.1",
+        "downloadUrl": "https://github.com/Gustavohps10/redmine-plugin/releases/download/v0.13.1/gustavohps10-redmine-0.13.1.tladdon",
+        "requiredApiVersion": ">=0.18.0",
+        "releaseDate": "2026-12-07",
+        "sha256": "4d7677769661e6449d7a85a347242a34dd6cceaf800abc48eeb4b58238d0e0d0",
+        "size": 1086211,
+        "changelog": [
+          "Release 0.1.1"
+        ]
+      },
       {
         "version": "0.13.0",
         "downloadUrl": "https://github.com/Gustavohps10/redmine-plugin/releases/download/v0.13.0/gustavohps10-redmine-0.13.0.tladdon",
@@ -434,7 +456,7 @@
   {
     "id": "mistertick-discord",
     "name": "Discord Presence",
-    "version": "0.8.0",
+    "version": "0.8.1",
     "capabilities": [
       "auth",
       "observer"
@@ -452,15 +474,26 @@
       "plus"
     ],
     "tier": "plus",
-    "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.8.0/download",
-    "sha256": "822f0c6745b0aae0d7111dfc958124eefa6c27f903be35e744b0028d94b9d903",
-    "size": 883280,
-    "requiredApiVersion": ">=0.17.0",
-    "releaseDate": "2026-12-06",
+    "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.8.1/download",
+    "sha256": "4aecb2777ebc01154c42ca868fb37256bbd191137da5e34641296531c12175ad",
+    "size": 883372,
+    "requiredApiVersion": ">=0.18.0",
+    "releaseDate": "2026-12-07",
     "changelog": [
       "Release 0.1.0"
     ],
     "packages": [
+      {
+        "version": "0.8.1",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.8.1/download",
+        "requiredApiVersion": ">=0.18.0",
+        "releaseDate": "2026-12-07",
+        "sha256": "4aecb2777ebc01154c42ca868fb37256bbd191137da5e34641296531c12175ad",
+        "size": 883372,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
       {
         "version": "0.8.0",
         "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-discord/versions/0.8.0/download",
@@ -587,7 +620,7 @@
   {
     "id": "mistertick-dracula",
     "name": "Dracula",
-    "version": "0.4.0",
+    "version": "0.4.1",
     "capabilities": [
       "theme"
     ],
@@ -604,18 +637,29 @@
       "light"
     ],
     "tier": "free",
-    "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.4.0/mistertick-dracula-0.4.0.tladdon",
-    "requiredApiVersion": ">=0.17.0",
-    "releaseDate": "2026-12-06",
+    "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.4.1/mistertick-dracula-0.4.1.tladdon",
+    "requiredApiVersion": ">=0.18.0",
+    "releaseDate": "2026-12-07",
     "changelog": [
       "Release 0.1.0"
     ],
     "packages": [
       {
+        "version": "0.4.1",
+        "requiredApiVersion": ">=0.18.0",
+        "releaseDate": "2026-12-07",
+        "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.4.1/mistertick-dracula-0.4.1.tladdon",
+        "sha256": "4dfc216c6134a03be403aeec46826c132a52389b273375c83f514e20a42b7e1b",
+        "size": 23064,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
         "version": "0.4.0",
+        "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.4.0/mistertick-dracula-0.4.0.tladdon",
         "requiredApiVersion": ">=0.17.0",
         "releaseDate": "2026-12-06",
-        "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.4.0/mistertick-dracula-0.4.0.tladdon",
         "sha256": "88369a61418bc76dcf9e00aec4016456202a4b2b37133174d3781d8f9852aba7",
         "size": 23007,
         "changelog": [
@@ -712,13 +756,13 @@
       }
     ],
     "main": "dist/index.js",
-    "sha256": "88369a61418bc76dcf9e00aec4016456202a4b2b37133174d3781d8f9852aba7",
-    "size": 23007
+    "sha256": "4dfc216c6134a03be403aeec46826c132a52389b273375c83f514e20a42b7e1b",
+    "size": 23064
   },
   {
     "id": "mistertick-jira",
     "name": "Jira Cloud",
-    "version": "0.3.0",
+    "version": "0.3.1",
     "capabilities": [
       "auth",
       "dataSource"
@@ -735,15 +779,26 @@
       "plus"
     ],
     "tier": "plus",
-    "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.3.0/download",
-    "sha256": "3237d63e8f7ad68a9f631a58c1eebe461c1e1ce907735c402bbdb849dccdcf04",
-    "size": 841294,
-    "requiredApiVersion": ">=0.17.0",
-    "releaseDate": "2026-12-06",
+    "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.3.1/download",
+    "sha256": "07e3a9f15fbc9e721a75d5448a4b37e5793ce0a4ed99ccdd9095478d61d45644",
+    "size": 841392,
+    "requiredApiVersion": ">=0.18.0",
+    "releaseDate": "2026-12-07",
     "changelog": [
       "Release 0.1.0"
     ],
     "packages": [
+      {
+        "version": "0.3.1",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.3.1/download",
+        "requiredApiVersion": ">=0.18.0",
+        "releaseDate": "2026-12-07",
+        "sha256": "07e3a9f15fbc9e721a75d5448a4b37e5793ce0a4ed99ccdd9095478d61d45644",
+        "size": 841392,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
       {
         "version": "0.3.0",
         "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/mistertick-jira/versions/0.3.0/download",
@@ -881,7 +936,7 @@
   {
     "id": "rastrokit-git-watcher",
     "name": "Git Watcher",
-    "version": "0.2.2",
+    "version": "0.2.3",
     "tier": "plus",
     "capabilities": [
       "observer"
@@ -898,14 +953,25 @@
       "productivity",
       "plus"
     ],
-    "requiredApiVersion": ">=0.17.0",
+    "requiredApiVersion": ">=0.18.0",
     "main": "dist/index.js",
-    "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-git-watcher/versions/0.2.2/download",
-    "releaseDate": "2026-12-06",
+    "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-git-watcher/versions/0.2.3/download",
+    "releaseDate": "2026-12-07",
     "changelog": [
       "Release 0.2.0"
     ],
     "packages": [
+      {
+        "version": "0.2.3",
+        "requiredApiVersion": ">=0.18.0",
+        "releaseDate": "2026-12-07",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-git-watcher/versions/0.2.3/download",
+        "sha256": "dce554851eb1e30293a4160b6199b8301db2126a12561051fb46347d20ac8dbd",
+        "size": 477367,
+        "changelog": [
+          "Release 0.2.0"
+        ]
+      },
       {
         "version": "0.2.2",
         "requiredApiVersion": ">=0.17.0",
@@ -940,13 +1006,13 @@
         ]
       }
     ],
-    "sha256": "20e75dd9a7fceb2c9ef9f4c59085dfdf27034dcc30dbd5d0aff212a6ded4ec52",
-    "size": 477260
+    "sha256": "dce554851eb1e30293a4160b6199b8301db2126a12561051fb46347d20ac8dbd",
+    "size": 477367
   },
   {
     "id": "rastrokit-mcp",
     "name": "Rastro MCP",
-    "version": "0.2.1",
+    "version": "0.3.0",
     "tier": "plus",
     "capabilities": [],
     "author": "Rastro",
@@ -959,14 +1025,36 @@
       "automation",
       "plus"
     ],
-    "requiredApiVersion": ">=0.17.0",
+    "requiredApiVersion": ">=0.18.0",
     "main": "dist/index.js",
-    "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-mcp/versions/0.2.1/download",
-    "releaseDate": "2026-12-06",
+    "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-mcp/versions/0.3.0/download",
+    "releaseDate": "2026-12-07",
     "changelog": [
       "Release 0.2.0"
     ],
     "packages": [
+      {
+        "version": "0.3.0",
+        "requiredApiVersion": ">=0.18.0",
+        "releaseDate": "2026-12-07",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-mcp/versions/0.3.0/download",
+        "sha256": "383367ee4559bb07f07e3699cf80dee7b0d87161d07ceaa81bd7e6c0f7f98817",
+        "size": 532803,
+        "changelog": [
+          "Release 0.2.0"
+        ]
+      },
+      {
+        "version": "0.2.2",
+        "requiredApiVersion": ">=0.18.0",
+        "releaseDate": "2026-12-07",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-mcp/versions/0.2.2/download",
+        "sha256": "c90173fbaa9f8f0a1264656885fff648f30886c8a928850bca28ae16ebabf43b",
+        "size": 528422,
+        "changelog": [
+          "Release 0.2.0"
+        ]
+      },
       {
         "version": "0.2.1",
         "requiredApiVersion": ">=0.17.0",
@@ -990,13 +1078,13 @@
         ]
       }
     ],
-    "sha256": "47386f3a4ac7ee2b4fe72c3d3739ceedbca666b2e3f2dadf3bb5afd7695910db",
-    "size": 528316
+    "sha256": "383367ee4559bb07f07e3699cf80dee7b0d87161d07ceaa81bd7e6c0f7f98817",
+    "size": 532803
   },
   {
     "id": "rastrokit-window-watcher",
     "name": "Window Watcher",
-    "version": "0.3.0",
+    "version": "0.3.1",
     "capabilities": [
       "observer"
     ],
@@ -1012,18 +1100,29 @@
       "afk",
       "productivity"
     ],
-    "downloadUrl": "https://github.com/rastrokit/window-watcher-addon/releases/download/v0.3.0/rastrokit-window-watcher-0.3.0.tladdon",
-    "requiredApiVersion": ">=0.17.0",
-    "releaseDate": "2026-12-06",
+    "downloadUrl": "https://github.com/rastrokit/window-watcher-addon/releases/download/v0.3.1/rastrokit-window-watcher-0.3.1.tladdon",
+    "requiredApiVersion": ">=0.18.0",
+    "releaseDate": "2026-12-07",
     "changelog": [
       "Initial release with active window session coalescing, privacy ignore list, and deterministic task rules."
     ],
     "packages": [
       {
+        "version": "0.3.1",
+        "requiredApiVersion": ">=0.18.0",
+        "releaseDate": "2026-12-07",
+        "downloadUrl": "https://github.com/rastrokit/window-watcher-addon/releases/download/v0.3.1/rastrokit-window-watcher-0.3.1.tladdon",
+        "sha256": "124a10e25736d554ef8f2b8a527faac48aeed4e36299063d45f886ecd45436a6",
+        "size": 481508,
+        "changelog": [
+          "Initial release with active window session coalescing, privacy ignore list, and deterministic task rules."
+        ]
+      },
+      {
         "version": "0.3.0",
+        "downloadUrl": "https://github.com/rastrokit/window-watcher-addon/releases/download/v0.3.0/rastrokit-window-watcher-0.3.0.tladdon",
         "requiredApiVersion": ">=0.17.0",
         "releaseDate": "2026-12-06",
-        "downloadUrl": "https://github.com/rastrokit/window-watcher-addon/releases/download/v0.3.0/rastrokit-window-watcher-0.3.0.tladdon",
         "sha256": "de11ff0d8bb0b0a610c49736bf33366cbcbc7e1eb52e17553bc297279d03b3b6",
         "size": 481390,
         "changelog": [
@@ -1065,7 +1164,7 @@
       }
     ],
     "main": "dist/index.js",
-    "sha256": "de11ff0d8bb0b0a610c49736bf33366cbcbc7e1eb52e17553bc297279d03b3b6",
-    "size": 481390
+    "sha256": "124a10e25736d554ef8f2b8a527faac48aeed4e36299063d45f886ecd45436a6",
+    "size": 481508
   }
 ]
