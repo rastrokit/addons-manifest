@@ -1,6 +1,6 @@
 id: rastrokit-mcp
 name: Rastro MCP
-version: 0.2.2
+version: 0.3.0
 tier: plus
 capabilities: []
 author: Rastro
@@ -14,11 +14,19 @@ tags:
   - plus
 requiredApiVersion: '>=0.18.0'
 main: dist/index.js
-downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-mcp/versions/0.2.2/download
+downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-mcp/versions/0.3.0/download
 releaseDate: '2026-12-07'
 changelog:
   - Release 0.2.0
 packages:
+  - version: 0.3.0
+    requiredApiVersion: '>=0.18.0'
+    releaseDate: '2026-12-07'
+    downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-mcp/versions/0.3.0/download
+    sha256: 383367ee4559bb07f07e3699cf80dee7b0d87161d07ceaa81bd7e6c0f7f98817
+    size: 532803
+    changelog:
+      - Release 0.2.0
   - version: 0.2.2
     requiredApiVersion: '>=0.18.0'
     releaseDate: '2026-12-07'
@@ -43,5 +51,5 @@ packages:
     size: 528236
     changelog:
       - Release 0.2.0
-sha256: c90173fbaa9f8f0a1264656885fff648f30886c8a928850bca28ae16ebabf43b
-size: 528422
+sha256: 383367ee4559bb07f07e3699cf80dee7b0d87161d07ceaa81bd7e6c0f7f98817
+size: 532803
