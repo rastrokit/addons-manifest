@@ -7,7 +7,7 @@ Este registro descreve os controles presentes em [src/index.ts](../src/index.ts)
 - O serviço extrai o autor e o repositório da URL do manifesto no GitHub.
 - O ID do addon deve começar com o nome desse autor ou organização, seguido de `-`.
 - Quando o manifesto informa um `id`, ele deve corresponder ao ID enviado na solicitação.
-- O download deve apontar para um arquivo `.tladdon` em uma Release do mesmo repositório. Addons oficiais da organização `mistertick` também podem usar a rota Plus autorizada da API.
+- O download deve apontar para um arquivo `.tladdon` em uma Release do mesmo repositório. Addons oficiais da organização `rastrokit` também podem usar a rota Plus autorizada da API.
 - Nas atualizações, o serviço consulta o registro existente. Quando seu `sourceUrl` identifica um repositório do GitHub, rejeita uma origem diferente.
 
 ## Limites e verificações pendentes
