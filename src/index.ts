@@ -5,7 +5,7 @@ export interface Env {
 }
 
 const OFFICIAL_GITHUB_OWNER = 'rastrokit'
-const OFFICIAL_ADDON_ID_PREFIX = 'mistertick-'
+const OFFICIAL_ADDON_ID_PREFIX = 'rastrokit-'
 
 function extractGitHubInfo(urlStr: string): { owner: string; repo: string } | null {
   try {
@@ -169,7 +169,7 @@ export default {
         manifestRes = await fetch(ghApiRawUrl, {
           headers: {
             Authorization: `Bearer ${env.GITHUB_PAT}`,
-            'User-Agent': 'Mistertick-Addons-Registry-Worker',
+            'User-Agent': 'Rastro-Addons-Registry-Worker',
             Accept: 'application/vnd.github.v3.raw',
           },
         })
@@ -253,7 +253,7 @@ export default {
       const checkFileRes = await fetch(apiUrl, {
         headers: {
           Authorization: `Bearer ${env.GITHUB_PAT}`,
-          'User-Agent': 'Mistertick-Addons-Registry-Worker',
+          'User-Agent': 'Rastro-Addons-Registry-Worker',
           Accept: 'application/vnd.github.v3+json',
         },
       })
@@ -313,7 +313,7 @@ export default {
         method: 'PUT',
         headers: {
           Authorization: `Bearer ${env.GITHUB_PAT}`,
-          'User-Agent': 'Mistertick-Addons-Registry-Worker',
+          'User-Agent': 'Rastro-Addons-Registry-Worker',
           Accept: 'application/vnd.github.v3+json',
           'Content-Type': 'application/json',
         },
