@@ -551,6 +551,357 @@
     "size": 508608
   },
   {
+    "id": "rastrokit-discord",
+    "name": "Discord Presence",
+    "version": "0.8.3",
+    "capabilities": [
+      "auth",
+      "observer"
+    ],
+    "author": "Rastro",
+    "shortDescription": "Captura automática de chamadas de voz e presença no Discord Desktop via IPC.",
+    "description": "Conector oficial Rastro Plus para sincronizar status do timer e gerar sugestões automáticas de apontamento ao encerrar chamadas de voz no aplicativo Discord Desktop via IPC nativo e OAuth2 PKCE.",
+    "iconUrl": "https://www.rastrokit.dev/ui/temp-plugins-icons/discord.png",
+    "sourceUrl": "https://github.com/rastrokit/discord-addon",
+    "homepage": "https://www.rastrokit.dev",
+    "tags": [
+      "discord",
+      "watcher",
+      "voice",
+      "plus"
+    ],
+    "tier": "plus",
+    "main": "dist/index.js",
+    "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-discord/versions/0.8.3/download",
+    "sha256": "296c52071b68cdcb9447c140a3fb3d8c29d39d22c0ca77f6a870d9f70c97ab31",
+    "size": 883822,
+    "requiredApiVersion": ">=0.19.0",
+    "releaseDate": "2026-12-13",
+    "changelog": [
+      "Release 0.1.0"
+    ],
+    "packages": [
+      {
+        "version": "0.8.3",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-discord/versions/0.8.3/download",
+        "requiredApiVersion": ">=0.19.0",
+        "releaseDate": "2026-12-13",
+        "sha256": "296c52071b68cdcb9447c140a3fb3d8c29d39d22c0ca77f6a870d9f70c97ab31",
+        "size": 883822,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.8.2",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-discord/versions/0.8.2/download",
+        "requiredApiVersion": ">=0.19.0",
+        "releaseDate": "2026-12-13",
+        "sha256": "8c73f7ff7054be8dc77a4d072e171e2018fc5e8642a1e19259a1373113028cbf",
+        "size": 883796,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.8.1",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-discord/versions/0.8.1/download",
+        "requiredApiVersion": ">=0.18.0",
+        "releaseDate": "2026-12-07",
+        "sha256": "4aecb2777ebc01154c42ca868fb37256bbd191137da5e34641296531c12175ad",
+        "size": 883372,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.8.0",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-discord/versions/0.8.0/download",
+        "requiredApiVersion": ">=0.17.0",
+        "releaseDate": "2026-12-06",
+        "sha256": "822f0c6745b0aae0d7111dfc958124eefa6c27f903be35e744b0028d94b9d903",
+        "size": 883280,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.7.0",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-discord/versions/0.7.0/download",
+        "requiredApiVersion": ">=0.16.0",
+        "releaseDate": "2026-12-04",
+        "sha256": "751ef4ecc6a8a1089b023dd4b5a028a3a773679ecb839ce39d50f63177a35e10",
+        "size": 882631,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.6.2",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-discord/versions/0.6.2/download",
+        "requiredApiVersion": ">=0.15.2",
+        "releaseDate": "2026-11-29",
+        "sha256": "7f50a6738d00892ca2adbb0e604b22880d422b49bf3c68626c7c358aa3b287b7",
+        "size": 877703,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.6.1",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-discord/versions/0.6.1/download",
+        "requiredApiVersion": ">=0.15.0",
+        "releaseDate": "2026-11-17",
+        "sha256": "3f3a0dec6aaaa4ebfe9ef1d5f4524cf00ad985488458e3f917b875f1b3d212c2",
+        "size": 877698,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.6.0",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-discord/versions/0.6.0/download",
+        "requiredApiVersion": ">=0.14.0",
+        "releaseDate": "2026-11-05",
+        "sha256": "a1dad10b820359dcfb1033d812c075007eca476e47f9f5ae814dfb528cce6979",
+        "size": 758265,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.5.1",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-discord/versions/0.5.1/download",
+        "requiredApiVersion": ">=0.13.0",
+        "releaseDate": "2026-10-26",
+        "sha256": "a203f46baaa688fa7215861d5210048f1e1f920872a7f19795f044f5df27ef75",
+        "size": 733115,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.5.0",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-discord/versions/0.5.0/download",
+        "requiredApiVersion": ">=0.12.0",
+        "releaseDate": "2026-10-24",
+        "sha256": "4fab64fac6bd5588138ea6919cdc0bee3d47920a04d9cc4424cd3e9cbdfb259d",
+        "size": 731517,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.4.0",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-discord/versions/0.4.0/download",
+        "requiredApiVersion": ">=0.11.0",
+        "releaseDate": "2026-10-23",
+        "sha256": "3338659228d6f5e2ac305a3fe39676afb1c079bf4e06de7398f3a669c3efed18",
+        "size": 731319,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.3.0",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-discord/versions/0.3.0/download",
+        "requiredApiVersion": ">=0.11.0",
+        "releaseDate": "2026-10-22",
+        "sha256": "f4631b54d2dc63e3ab8312d88c38e4ebd9cf8cf34773fe22fef427a1218def7c",
+        "size": 729988,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.2.0",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-discord/versions/0.2.0/download",
+        "requiredApiVersion": ">=0.9.0",
+        "releaseDate": "2026-10-17",
+        "sha256": "4aa0c44f0b2d51670b94ad0b6a85f5ffca88d4a59337ac385e6dc75734ccc2c1",
+        "size": 721226,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.1.0",
+        "downloadUrl": "https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-discord/versions/0.1.0/download",
+        "requiredApiVersion": ">=0.9.0",
+        "releaseDate": "2026-10-13",
+        "sha256": "c123d510cdc7ca556a1dab4f05723aaac9bde9fb35a1eae3c73a90b676592714",
+        "size": 1334998,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rastrokit-dracula",
+    "name": "Dracula",
+    "version": "0.4.3",
+    "capabilities": [
+      "theme"
+    ],
+    "author": "Rastro",
+    "shortDescription": "Dracula theme with light and dark palettes",
+    "description": "Customize Rastro with Dracula colors while preserving the application's light and dark modes.",
+    "iconUrl": "https://raw.githubusercontent.com/rastrokit/dracula-theme/main/icon.png",
+    "sourceUrl": "https://github.com/rastrokit/dracula-theme",
+    "homepage": "https://github.com/rastrokit/dracula-theme#readme",
+    "tags": [
+      "theme",
+      "dracula",
+      "dark",
+      "light"
+    ],
+    "tier": "free",
+    "main": "dist/index.js",
+    "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.4.3/rastrokit-dracula-0.4.3.tladdon",
+    "requiredApiVersion": ">=0.19.0",
+    "releaseDate": "2026-12-13",
+    "changelog": [
+      "Release 0.1.0"
+    ],
+    "packages": [
+      {
+        "version": "0.4.3",
+        "requiredApiVersion": ">=0.19.0",
+        "releaseDate": "2026-12-13",
+        "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.4.3/rastrokit-dracula-0.4.3.tladdon",
+        "sha256": "9caf28194cb1d84620627b6ccee1f6e0981afb2de8b34e5b89009e0bf48d4c6e",
+        "size": 23167,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.4.2",
+        "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.4.2/rastrokit-dracula-0.4.2.tladdon",
+        "requiredApiVersion": ">=0.19.0",
+        "releaseDate": "2026-12-13",
+        "sha256": "620ca173db44bbc261ff5d51e6c205270f6bef3f174e86d2e55f79a982584a9f",
+        "size": 23119,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.4.1",
+        "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.4.1/rastrokit-dracula-0.4.1.tladdon",
+        "requiredApiVersion": ">=0.18.0",
+        "releaseDate": "2026-12-07",
+        "sha256": "4dfc216c6134a03be403aeec46826c132a52389b273375c83f514e20a42b7e1b",
+        "size": 23064,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.4.0",
+        "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.4.0/rastrokit-dracula-0.4.0.tladdon",
+        "requiredApiVersion": ">=0.17.0",
+        "releaseDate": "2026-12-06",
+        "sha256": "88369a61418bc76dcf9e00aec4016456202a4b2b37133174d3781d8f9852aba7",
+        "size": 23007,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.3.5",
+        "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.3.5/rastrokit-dracula-0.3.5.tladdon",
+        "requiredApiVersion": ">=0.16.0",
+        "releaseDate": "2026-12-04",
+        "sha256": "dbf7588071071b60aa484cbc3ef7edfcf3fe00bfa8f8873238e883ef6fa84477",
+        "size": 22936,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.3.4",
+        "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.3.4/rastrokit-dracula-0.3.4.tladdon",
+        "requiredApiVersion": ">=0.15.2",
+        "releaseDate": "2026-11-29",
+        "sha256": "997a2141f9b9fa4f7ca6fda44d91dd95793ccb368a35fbce5634ca635e1953e6",
+        "size": 22872,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.3.3",
+        "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.3.3/rastrokit-dracula-0.3.3.tladdon",
+        "requiredApiVersion": ">=0.15.0",
+        "releaseDate": "2026-11-17",
+        "sha256": "b152ec81058542ab8e84fc1c6526b9773edd11392eef406b1ff511b4e7478f04",
+        "size": 22808,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.3.2",
+        "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.3.2/rastrokit-dracula-0.3.2.tladdon",
+        "requiredApiVersion": ">=0.14.0",
+        "releaseDate": "2026-11-05",
+        "sha256": "a686bce4ca08e309a46efe48cb197d6753d91b5e98732109553290f943e43848",
+        "size": 22744,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.3.1",
+        "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.3.1/rastrokit-dracula-0.3.1.tladdon",
+        "requiredApiVersion": ">=0.13.0",
+        "releaseDate": "2026-10-26",
+        "sha256": "c9ced39ab4200bbce9616f1ce34d38231fcdeebe910ae65ad430b482fceffb33",
+        "size": 22677,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.3.0",
+        "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.3.0/rastrokit-dracula-0.3.0.tladdon",
+        "requiredApiVersion": ">=0.12.0",
+        "releaseDate": "2026-10-24",
+        "sha256": "22c8e93a87149f5987c9a2986ed9c8d577302822cdc787789d261fe5b1898446",
+        "size": 22615,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.2.0",
+        "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.2.0/rastrokit-dracula-0.2.0.tladdon",
+        "requiredApiVersion": ">=0.11.0",
+        "releaseDate": "2026-10-23",
+        "sha256": "22dc6a95ae3dc711aa3243d0385030907fba5eead13252b3c40c13ea11ac7fc2",
+        "size": 22541,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      },
+      {
+        "version": "0.1.0",
+        "downloadUrl": "https://github.com/rastrokit/dracula-theme/releases/download/v0.1.0/rastrokit-dracula-0.1.0.tladdon",
+        "requiredApiVersion": ">=0.11.0",
+        "releaseDate": "2026-10-22",
+        "sha256": "cf1613e3aaf0eaed8e6f45fd1bec1c798325d80aa30e1c1072db7e5601cd2abe",
+        "size": 22445,
+        "changelog": [
+          "Release 0.1.0"
+        ]
+      }
+    ],
+    "sha256": "9caf28194cb1d84620627b6ccee1f6e0981afb2de8b34e5b89009e0bf48d4c6e",
+    "size": 23167
+  },
+  {
     "id": "rastrokit-git-watcher",
     "name": "Git Watcher",
     "version": "0.2.4",
