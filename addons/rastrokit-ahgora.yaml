@@ -1,6 +1,6 @@
 id: rastrokit-ahgora
 name: Ahgora Ponto
-version: 0.1.4
+version: 0.1.5
 capabilities:
   - auth
   - punch
@@ -22,13 +22,21 @@ tags:
   - timesheet
   - plus
 tier: plus
-downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-ahgora/versions/0.1.4/download
+downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-ahgora/versions/0.1.5/download
 requiredApiVersion: '>=0.20.0'
 main: dist/index.js
 releaseDate: '2026-12-14'
 changelog:
   - Release 0.1.0
 packages:
+  - version: 0.1.5
+    requiredApiVersion: '>=0.20.0'
+    releaseDate: '2026-12-14'
+    downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-ahgora/versions/0.1.5/download
+    sha256: 4935a491da62e8aec6a3c1cbf7b0a17301b609535d63313c2bb188cd4ede91da
+    size: 509737
+    changelog:
+      - Release 0.1.0
   - version: 0.1.4
     requiredApiVersion: '>=0.20.0'
     releaseDate: '2026-12-14'
@@ -69,5 +77,5 @@ packages:
     size: 507994
     changelog:
       - Release 0.1.0
-sha256: b456af3d98cd641c470462b90da104f272bce8674b3c76b73cd9088b13f1ba97
-size: 508736
+sha256: 4935a491da62e8aec6a3c1cbf7b0a17301b609535d63313c2bb188cd4ede91da
+size: 509737
