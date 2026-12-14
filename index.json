@@ -649,6 +649,91 @@
     "size": 508736
   },
   {
+    "id": "rastrokit-antigravity",
+    "name": "Antigravity",
+    "version": "0.1.1",
+    "capabilities": [
+      "observer"
+    ],
+    "author": "Rastro",
+    "shortDescription": "Rastreia sessões de agentes Antigravity (histórico e ao vivo) no Observar.",
+    "description": "Lê localmente os logs de sessões do Antigravity (~/.gemini/antigravity/brain), agrupa turnos em blocos reais de trabalho e exibe prompts, arquivos tocados e sessões em andamento no Observar.",
+    "iconUrl": "https://raw.githubusercontent.com/rastrokit/antigravity-addon/main/src/icon.png",
+    "sourceUrl": "https://github.com/rastrokit/antigravity-addon",
+    "homepage": "https://github.com/rastrokit/antigravity-addon#readme",
+    "tags": [
+      "antigravity",
+      "ai-agents",
+      "observer",
+      "productivity"
+    ],
+    "tier": "free",
+    "main": "dist/index.js",
+    "requiredApiVersion": ">=0.20.0",
+    "releaseDate": "2026-12-14",
+    "changelog": [
+      "Versão inicial com leitura de histórico local e detecção ao vivo de sessões Antigravity."
+    ],
+    "packages": [
+      {
+        "version": "0.1.1",
+        "requiredApiVersion": ">=0.20.0",
+        "releaseDate": "2026-12-14",
+        "downloadUrl": "https://github.com/rastrokit/antigravity-addon/releases/download/v0.1.1/rastrokit-antigravity-0.1.1.tladdon",
+        "sha256": "c395b9c5e2b30512ba9cd6dec859226ac2e137201a9ee16a5ac32fb3d7b37c56",
+        "size": 567510,
+        "changelog": [
+          "Versão inicial com leitura de histórico local e detecção ao vivo de sessões Antigravity."
+        ]
+      }
+    ],
+    "downloadUrl": "https://github.com/rastrokit/antigravity-addon/releases/download/v0.1.1/rastrokit-antigravity-0.1.1.tladdon",
+    "sha256": "c395b9c5e2b30512ba9cd6dec859226ac2e137201a9ee16a5ac32fb3d7b37c56",
+    "size": 567510
+  },
+  {
+    "id": "rastrokit-codex",
+    "name": "Codex",
+    "version": "0.1.1",
+    "capabilities": [
+      "observer"
+    ],
+    "author": "Rastro",
+    "shortDescription": "Mostra sessões do Codex no Observar, com histórico e atividade recente.",
+    "description": "Lê os arquivos JSONL locais do Codex e agrupa pedidos, comandos e arquivos em blocos de interação.",
+    "iconUrl": "https://raw.githubusercontent.com/rastrokit/codex-addon/main/src/icon.svg",
+    "sourceUrl": "https://github.com/rastrokit/codex-addon",
+    "homepage": "https://github.com/rastrokit/codex-addon#readme",
+    "tags": [
+      "codex",
+      "ai-agents",
+      "observer"
+    ],
+    "tier": "free",
+    "main": "dist/index.js",
+    "requiredApiVersion": ">=0.20.0",
+    "releaseDate": "2026-12-14",
+    "changelog": [
+      "Versão inicial com histórico local e atividade recente do Codex."
+    ],
+    "packages": [
+      {
+        "version": "0.1.1",
+        "requiredApiVersion": ">=0.20.0",
+        "releaseDate": "2026-12-14",
+        "downloadUrl": "https://github.com/rastrokit/codex-addon/releases/download/v0.1.1/rastrokit-codex-0.1.1.tladdon",
+        "sha256": "2200c4e8b0520dd63fa3e6577223da5a0916a5d29c60acfc8294f1e2741b04b0",
+        "size": 551526,
+        "changelog": [
+          "Versão inicial com histórico local e atividade recente do Codex."
+        ]
+      }
+    ],
+    "downloadUrl": "https://github.com/rastrokit/codex-addon/releases/download/v0.1.1/rastrokit-codex-0.1.1.tladdon",
+    "sha256": "2200c4e8b0520dd63fa3e6577223da5a0916a5d29c60acfc8294f1e2741b04b0",
+    "size": 551526
+  },
+  {
     "id": "rastrokit-discord",
     "name": "Discord Presence",
     "version": "0.8.5",
