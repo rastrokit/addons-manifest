@@ -1,12 +1,12 @@
 id: rastrokit-jira
 name: Jira Cloud
-version: 0.3.5
+version: 0.3.6
 capabilities:
   - auth
   - dataSource
 author: Rastro
 shortDescription: Issues e apontamentos do Jira Cloud no Rastro.
-description: Integração Jira Cloud com API token, leitura de issues e sincronização de worklogs. Em desenvolvimento; depende da evolução do SDK.
+description: IntegraÃ§Ã£o Jira Cloud com API token, leitura de issues e sincronizaÃ§Ã£o de worklogs. Em desenvolvimento; depende da evoluÃ§Ã£o do SDK.
 iconUrl: https://www.rastrokit.dev/ui/temp-plugins-icons/jira.png
 sourceUrl: https://github.com/rastrokit/jira-addon
 homepage: https://www.rastrokit.dev
@@ -16,17 +16,25 @@ tags:
   - plus
 tier: plus
 main: dist/index.js
-downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-jira/versions/0.3.5/download
-sha256: d962437574eff69d1493d52486e53839a492c30ba53bac81ec74b4bb75927b80
-size: 841988
-requiredApiVersion: '>=0.19.0'
-releaseDate: '2026-12-13'
+downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-jira/versions/0.3.6/download
+sha256: d1583aa97d04965837263e8c3a161bd3f0f615265f1e5dea95cbbcde21a10416
+size: 842043
+requiredApiVersion: '>=0.20.0'
+releaseDate: '2026-12-14'
 changelog:
   - Release 0.1.0
 packages:
+  - version: 0.3.6
+    downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-jira/versions/0.3.6/download
+    requiredApiVersion: '>=0.20.0'
+    releaseDate: '2026-12-14'
+    sha256: d1583aa97d04965837263e8c3a161bd3f0f615265f1e5dea95cbbcde21a10416
+    size: 842043
+    changelog:
+      - Release 0.1.0
   - version: 0.3.5
     downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-jira/versions/0.3.5/download
-    requiredApiVersion: '>=0.19.0'
+    requiredApiVersion: '>=0.20.0'
     releaseDate: '2026-12-13'
     sha256: d962437574eff69d1493d52486e53839a492c30ba53bac81ec74b4bb75927b80
     size: 841988
@@ -34,7 +42,7 @@ packages:
       - Release 0.1.0
   - version: 0.3.4
     downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-jira/versions/0.3.4/download
-    requiredApiVersion: '>=0.19.0'
+    requiredApiVersion: '>=0.20.0'
     releaseDate: '2026-12-13'
     sha256: d9f60558a0b00c5b8d75d8deddccf25b2a33494af716dc463437ec1778ab0471
     size: 841938
@@ -42,7 +50,7 @@ packages:
       - Release 0.1.0
   - version: 0.3.3
     downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-jira/versions/0.3.3/download
-    requiredApiVersion: '>=0.19.0'
+    requiredApiVersion: '>=0.20.0'
     releaseDate: '2026-12-13'
     sha256: d976c260b0c9e4c4ec3f9dbe8a8d2962378305cbefcc5ae0cbc87b832d9c6be6
     size: 841886
@@ -50,7 +58,7 @@ packages:
       - Release 0.1.0
   - version: 0.3.2
     downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-jira/versions/0.3.2/download
-    requiredApiVersion: '>=0.19.0'
+    requiredApiVersion: '>=0.20.0'
     releaseDate: '2026-12-13'
     sha256: b9d30a0f481bb886b0c94d746497decb00e38955781d25ae74f3508cf2b41efd
     size: 841852
