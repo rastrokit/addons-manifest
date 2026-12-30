@@ -1,12 +1,12 @@
 id: rastrokit-meet
 name: Google Meet
-version: 0.1.4
+version: 0.1.5
 capabilities:
   - auth
   - observer
 author: Rastro
-shortDescription: Detecção de chamadas ao vivo e histórico de reuniões Google Meet (multi-conta).
-description: Conecta múltiplas contas Google (pessoal e Workspace) ao Rastro via OAuth2 PKCE, detecta chamadas do Google Meet ao vivo no navegador e enriquece o Observar com reuniões do Google Calendar e Google Meet API.
+shortDescription: DetecÃ§Ã£o de chamadas ao vivo e histÃ³rico de reuniÃµes Google Meet (multi-conta).
+description: Conecta mÃºltiplas contas Google (pessoal e Workspace) ao Rastro via OAuth2 PKCE, detecta chamadas do Google Meet ao vivo no navegador e enriquece o Observar com reuniÃµes do Google Calendar e Google Meet API.
 iconUrl: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/google-meet.png
 sourceUrl: https://github.com/rastrokit/meet-addon
 homepage: https://github.com/rastrokit/meet-addon#readme
@@ -17,14 +17,22 @@ tags:
   - observer
 tier: plus
 main: dist/index.js
-downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-meet/versions/0.1.4/download
-sha256: 759d6009da5f79359b3894dbbb05a745bfd6ba1da46979dd15089470b63c62d6
-size: 573950
-requiredApiVersion: '>=0.22.0'
-releaseDate: '2026-12-19'
+downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-meet/versions/0.1.5/download
+sha256: db851146aa8077dcadf206b88ceea3ee05fdb4c7edb1717783517229ec48476c
+size: 599715
+requiredApiVersion: '>=0.23.0'
+releaseDate: '2026-12-30'
 changelog:
   - Release 0.1.0
 packages:
+  - version: 0.1.5
+    downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-meet/versions/0.1.5/download
+    requiredApiVersion: '>=0.23.0'
+    releaseDate: '2026-12-30'
+    sha256: db851146aa8077dcadf206b88ceea3ee05fdb4c7edb1717783517229ec48476c
+    size: 599715
+    changelog:
+      - Release 0.1.0
   - version: 0.1.4
     downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-meet/versions/0.1.4/download
     requiredApiVersion: '>=0.22.0'
