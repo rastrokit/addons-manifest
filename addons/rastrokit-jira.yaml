@@ -6,7 +6,7 @@ capabilities:
   - dataSource
 author: Rastro
 shortDescription: Issues e apontamentos do Jira Cloud no Rastro.
-description: IntegraÃƒÂ§ÃƒÂ£o Jira Cloud com API token, leitura de issues e sincronizaÃƒÂ§ÃƒÂ£o de worklogs. Em desenvolvimento; depende da evoluÃƒÂ§ÃƒÂ£o do SDK.
+description: Integração Jira Cloud com API token, leitura de issues e sincronização de worklogs. Em desenvolvimento; depende da evolução do SDK.
 iconUrl: https://www.rastrokit.dev/ui/temp-plugins-icons/jira.png
 sourceUrl: https://github.com/rastrokit/jira-addon
 homepage: https://www.rastrokit.dev

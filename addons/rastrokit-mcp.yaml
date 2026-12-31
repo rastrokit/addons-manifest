@@ -4,8 +4,8 @@ version: 0.3.8
 tier: plus
 capabilities: []
 author: Rastro
-shortDescription: Servidor MCP local expondo contratos atÃƒÂ´micos do Core do Rastro para agentes externos.
-description: Addon oficial Rastro Plus que sobe um servidor MCP Streamable HTTP em 127.0.0.1 com autenticaÃƒÂ§ÃƒÂ£o Bearer no Vault e permissÃƒÂµes granulares por escopo sobre workspaces, tarefas, timer, apontamentos, timeline Observar e addons.
+shortDescription: Servidor MCP local expondo contratos atômicos do Core do Rastro para agentes externos.
+description: Addon oficial Rastro Plus que sobe um servidor MCP Streamable HTTP em 127.0.0.1 com autenticação Bearer no Vault e permissões granulares por escopo sobre workspaces, tarefas, timer, apontamentos, timeline Observar e addons.
 iconUrl: https://www.rastrokit.dev/ui/temp-plugins-icons/mcp.png
 tags:
   - mcp

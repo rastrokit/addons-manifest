@@ -5,8 +5,8 @@ tier: plus
 capabilities:
   - observer
 author: Rastro
-shortDescription: Observador local de repositÃƒÂ³rios Git que captura branches, alteraÃƒÂ§ÃƒÂµes e commits do dia para contexto de apontamento.
-description: Addon oficial Rastro Plus que monitora repositÃƒÂ³rios Git locais em qualquer linguagem (C#, Go, TypeScript, Python, Rust, etc.), registrando sessÃƒÂµes de branch/working tree e commits do dia na timeline do observer e no Rastro MCP.
+shortDescription: Observador local de repositórios Git que captura branches, alterações e commits do dia para contexto de apontamento.
+description: Addon oficial Rastro Plus que monitora repositórios Git locais em qualquer linguagem (C#, Go, TypeScript, Python, Rust, etc.), registrando sessões de branch/working tree e commits do dia na timeline do observer e no Rastro MCP.
 iconUrl: https://www.rastrokit.dev/ui/temp-plugins-icons/git.png
 tags:
   - git

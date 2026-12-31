@@ -5,8 +5,8 @@ capabilities:
   - auth
   - observer
 author: Rastro
-shortDescription: DetecÃ§Ã£o de chamadas ao vivo e histÃ³rico de reuniÃµes Google Meet (multi-conta).
-description: Conecta mÃºltiplas contas Google (pessoal e Workspace) ao Rastro via OAuth2 PKCE, detecta chamadas do Google Meet ao vivo no navegador e enriquece o Observar com reuniÃµes do Google Calendar e Google Meet API.
+shortDescription: Detecção de chamadas ao vivo e histórico de reuniões Google Meet (multi-conta).
+description: Conecta múltiplas contas Google (pessoal e Workspace) ao Rastro via OAuth2 PKCE, detecta chamadas do Google Meet ao vivo no navegador e enriquece o Observar com reuniões do Google Calendar e Google Meet API.
 iconUrl: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/google-meet.png
 sourceUrl: https://github.com/rastrokit/meet-addon
 homepage: https://github.com/rastrokit/meet-addon#readme

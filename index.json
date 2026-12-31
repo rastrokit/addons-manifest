@@ -745,8 +745,8 @@
       "www.ahgora.com.br"
     ],
     "author": "Rastro",
-    "shortDescription": "IntegraÃƒÂ§ÃƒÂ£o de espelho de ponto com o MyAhgora para acompanhar batidas do dia e conciliar expediente vs. apontado.",
-    "description": "Addon oficial Rastro Plus que conecta na sessÃƒÂ£o web do MyAhgora (sem salvar senha nem usar localStorage) para sincronizar o espelho de ponto e cruzar expediente trabalhado com horas apontadas no Rastro.",
+    "shortDescription": "Integração de espelho de ponto com o MyAhgora para acompanhar batidas do dia e conciliar expediente vs. apontado.",
+    "description": "Addon oficial Rastro Plus que conecta na sessão web do MyAhgora (sem salvar senha nem usar localStorage) para sincronizar o espelho de ponto e cruzar expediente trabalhado com horas apontadas no Rastro.",
     "iconUrl": "https://www.rastrokit.dev/ui/temp-plugins-icons/ahgora.png",
     "sourceUrl": "https://github.com/rastrokit/my-ahgora-addon",
     "homepage": "https://github.com/rastrokit/my-ahgora-addon#readme",
@@ -877,8 +877,8 @@
       "observer"
     ],
     "author": "Rastro",
-    "shortDescription": "Rastreia sessÃµes de agentes Antigravity (histÃ³rico e ao vivo) no Observar.",
-    "description": "LÃª localmente os logs de sessÃµes do Antigravity (~/.gemini/antigravity/brain), agrupa turnos em blocos reais de trabalho e exibe prompts, arquivos tocados e sessÃµes em andamento no Observar.",
+    "shortDescription": "Rastreia sessões de agentes Antigravity (histórico e ao vivo) no Observar.",
+    "description": "Lê localmente os logs de sessões do Antigravity (~/.gemini/antigravity/brain), agrupa turnos em blocos reais de trabalho e exibe prompts, arquivos tocados e sessões em andamento no Observar.",
     "iconUrl": "https://raw.githubusercontent.com/rastrokit/antigravity-addon/main/src/icon.png",
     "sourceUrl": "https://github.com/rastrokit/antigravity-addon",
     "homepage": "https://github.com/rastrokit/antigravity-addon#readme",
@@ -894,7 +894,7 @@
     "requiredApiVersion": ">=0.23.0",
     "releaseDate": "2026-12-30",
     "changelog": [
-      "VersÃ£o inicial com leitura de histÃ³rico local e detecÃ§Ã£o ao vivo de sessÃµes Antigravity."
+      "Versão inicial com leitura de histórico local e detecção ao vivo de sessões Antigravity."
     ],
     "packages": [
       {
@@ -905,7 +905,7 @@
         "sha256": "e139719e85e4de6eb619dceee02b4d219920e6c6ae561d5453dcdbd965804f2b",
         "size": 595102,
         "changelog": [
-          "VersÃ£o inicial com leitura de histÃ³rico local e detecÃ§Ã£o ao vivo de sessÃµes Antigravity."
+          "Versão inicial com leitura de histórico local e detecção ao vivo de sessões Antigravity."
         ]
       },
       {
@@ -916,7 +916,7 @@
         "sha256": "ae2960a1521a3c6f03f343cf417bfc8de26845db1282f28ccbdc94dd6dcfd23f",
         "size": 569350,
         "changelog": [
-          "VersÃ£o inicial com leitura de histÃ³rico local e detecÃ§Ã£o ao vivo de sessÃµes Antigravity."
+          "Versão inicial com leitura de histórico local e detecção ao vivo de sessões Antigravity."
         ]
       },
       {
@@ -927,7 +927,7 @@
         "sha256": "e6ee515402c1752f962f3399655fe83b262621ce51a05754a49f1b538c55eb97",
         "size": 569160,
         "changelog": [
-          "VersÃ£o inicial com leitura de histÃ³rico local e detecÃ§Ã£o ao vivo de sessÃµes Antigravity."
+          "Versão inicial com leitura de histórico local e detecção ao vivo de sessões Antigravity."
         ]
       },
       {
@@ -938,7 +938,7 @@
         "sha256": "d5a442f4d710ab62bd1bb8f001f162537efb1336045c20d942ca6d13e3ec6efc",
         "size": 568624,
         "changelog": [
-          "VersÃ£o inicial com leitura de histÃ³rico local e detecÃ§Ã£o ao vivo de sessÃµes Antigravity."
+          "Versão inicial com leitura de histórico local e detecção ao vivo de sessões Antigravity."
         ]
       },
       {
@@ -949,7 +949,7 @@
         "sha256": "c395b9c5e2b30512ba9cd6dec859226ac2e137201a9ee16a5ac32fb3d7b37c56",
         "size": 567510,
         "changelog": [
-          "VersÃ£o inicial com leitura de histÃ³rico local e detecÃ§Ã£o ao vivo de sessÃµes Antigravity."
+          "Versão inicial com leitura de histórico local e detecção ao vivo de sessões Antigravity."
         ]
       }
     ],
@@ -1049,8 +1049,8 @@
       "observer"
     ],
     "author": "Rastro",
-    "shortDescription": "Mostra sessÃµes do Codex no Observar, com histÃ³rico e atividade recente.",
-    "description": "LÃª os arquivos JSONL locais do Codex e agrupa pedidos, comandos e arquivos em blocos de interaÃ§Ã£o.",
+    "shortDescription": "Mostra sessões do Codex no Observar, com histórico e atividade recente.",
+    "description": "Lê os arquivos JSONL locais do Codex e agrupa pedidos, comandos e arquivos em blocos de interação.",
     "iconUrl": "https://raw.githubusercontent.com/rastrokit/codex-addon/main/src/icon.svg",
     "sourceUrl": "https://github.com/rastrokit/codex-addon",
     "homepage": "https://github.com/rastrokit/codex-addon#readme",
@@ -1065,7 +1065,7 @@
     "requiredApiVersion": ">=0.23.0",
     "releaseDate": "2026-12-30",
     "changelog": [
-      "VersÃ£o inicial com histÃ³rico local e atividade recente do Codex."
+      "Versão inicial com histórico local e atividade recente do Codex."
     ],
     "packages": [
       {
@@ -1076,7 +1076,7 @@
         "sha256": "10114e85013c6263142024ec38aa09fc31105f5b700efb016fdb41cc4be1facb",
         "size": 579215,
         "changelog": [
-          "VersÃ£o inicial com histÃ³rico local e atividade recente do Codex."
+          "Versão inicial com histórico local e atividade recente do Codex."
         ]
       },
       {
@@ -1087,7 +1087,7 @@
         "sha256": "e7f2f39c82fc42318ef72a7f5a6c622568df9506c77338823ce03f2aadad40b8",
         "size": 553351,
         "changelog": [
-          "VersÃ£o inicial com histÃ³rico local e atividade recente do Codex."
+          "Versão inicial com histórico local e atividade recente do Codex."
         ]
       },
       {
@@ -1098,7 +1098,7 @@
         "sha256": "ed15007fe7d0330486d6b5f418ef07d76d0ffbe5045902358c56d27cdfa82705",
         "size": 553180,
         "changelog": [
-          "VersÃ£o inicial com histÃ³rico local e atividade recente do Codex."
+          "Versão inicial com histórico local e atividade recente do Codex."
         ]
       },
       {
@@ -1109,7 +1109,7 @@
         "sha256": "ada13d15a4d711a26b616648b1ef80dea97618dab634252c305f4d4313bcefca",
         "size": 552634,
         "changelog": [
-          "VersÃ£o inicial com histÃ³rico local e atividade recente do Codex."
+          "Versão inicial com histórico local e atividade recente do Codex."
         ]
       },
       {
@@ -1120,7 +1120,7 @@
         "sha256": "2200c4e8b0520dd63fa3e6577223da5a0916a5d29c60acfc8294f1e2741b04b0",
         "size": 551526,
         "changelog": [
-          "VersÃ£o inicial com histÃ³rico local e atividade recente do Codex."
+          "Versão inicial com histórico local e atividade recente do Codex."
         ]
       }
     ],
@@ -1136,8 +1136,8 @@
       "observer"
     ],
     "author": "Rastro",
-    "shortDescription": "Captura automÃƒÂ¡tica de chamadas de voz e presenÃƒÂ§a no Discord Desktop via IPC.",
-    "description": "Conector oficial Rastro Plus para sincronizar status do timer e gerar sugestÃƒÂµes automÃƒÂ¡ticas de apontamento ao encerrar chamadas de voz no aplicativo Discord Desktop via IPC nativo e OAuth2 PKCE.",
+    "shortDescription": "Captura automática de chamadas de voz e presença no Discord Desktop via IPC.",
+    "description": "Conector oficial Rastro Plus para sincronizar status do timer e gerar sugestões automáticas de apontamento ao encerrar chamadas de voz no aplicativo Discord Desktop via IPC nativo e OAuth2 PKCE.",
     "iconUrl": "https://www.rastrokit.dev/ui/temp-plugins-icons/discord.png",
     "sourceUrl": "https://github.com/rastrokit/discord-addon",
     "homepage": "https://www.rastrokit.dev",
@@ -1608,8 +1608,8 @@
       "observer"
     ],
     "author": "Rastro",
-    "shortDescription": "Observador local de repositÃƒÂ³rios Git que captura branches, alteraÃƒÂ§ÃƒÂµes e commits do dia para contexto de apontamento.",
-    "description": "Addon oficial Rastro Plus que monitora repositÃƒÂ³rios Git locais em qualquer linguagem (C#, Go, TypeScript, Python, Rust, etc.), registrando sessÃƒÂµes de branch/working tree e commits do dia na timeline do observer e no Rastro MCP.",
+    "shortDescription": "Observador local de repositórios Git que captura branches, alterações e commits do dia para contexto de apontamento.",
+    "description": "Addon oficial Rastro Plus que monitora repositórios Git locais em qualquer linguagem (C#, Go, TypeScript, Python, Rust, etc.), registrando sessões de branch/working tree e commits do dia na timeline do observer e no Rastro MCP.",
     "iconUrl": "https://www.rastrokit.dev/ui/temp-plugins-icons/git.png",
     "tags": [
       "git",
@@ -1762,8 +1762,8 @@
       "observer"
     ],
     "author": "Rastro",
-    "shortDescription": "Code Review multi-conexÃ£o, pipelines de CI e atividade do usuÃ¡rio para GitLab self-hosted e GitLab.com.",
-    "description": "Conecta mÃºltiplas instÃ¢ncias e contas GitLab ao Rastro, alimenta a tela nativa de Code Review e o cache local RxDB sem N+1 e extrai eventos retroativos do usuÃ¡rio (abertura, comentÃ¡rios, aprovaÃ§Ãµes, merges e pipelines) para o Observar.",
+    "shortDescription": "Code Review multi-conexão, pipelines de CI e atividade do usuário para GitLab self-hosted e GitLab.com.",
+    "description": "Conecta múltiplas instâncias e contas GitLab ao Rastro, alimenta a tela nativa de Code Review e o cache local RxDB sem N+1 e extrai eventos retroativos do usuário (abertura, comentários, aprovações, merges e pipelines) para o Observar.",
     "iconUrl": "https://raw.githubusercontent.com/rastrokit/gitlab-addon/main/src/icon.png",
     "sourceUrl": "https://github.com/rastrokit/gitlab-addon",
     "homepage": "https://github.com/rastrokit/gitlab-addon#readme",
@@ -1884,7 +1884,7 @@
     ],
     "author": "Rastro",
     "shortDescription": "Issues e apontamentos do Jira Cloud no Rastro.",
-    "description": "IntegraÃƒÂ§ÃƒÂ£o Jira Cloud com API token, leitura de issues e sincronizaÃƒÂ§ÃƒÂ£o de worklogs. Em desenvolvimento; depende da evoluÃƒÂ§ÃƒÂ£o do SDK.",
+    "description": "Integração Jira Cloud com API token, leitura de issues e sincronização de worklogs. Em desenvolvimento; depende da evolução do SDK.",
     "iconUrl": "https://www.rastrokit.dev/ui/temp-plugins-icons/jira.png",
     "sourceUrl": "https://github.com/rastrokit/jira-addon",
     "homepage": "https://www.rastrokit.dev",
@@ -2250,8 +2250,8 @@
     "tier": "plus",
     "capabilities": [],
     "author": "Rastro",
-    "shortDescription": "Servidor MCP local expondo contratos atÃƒÂ´micos do Core do Rastro para agentes externos.",
-    "description": "Addon oficial Rastro Plus que sobe um servidor MCP Streamable HTTP em 127.0.0.1 com autenticaÃƒÂ§ÃƒÂ£o Bearer no Vault e permissÃƒÂµes granulares por escopo sobre workspaces, tarefas, timer, apontamentos, timeline Observar e addons.",
+    "shortDescription": "Servidor MCP local expondo contratos atômicos do Core do Rastro para agentes externos.",
+    "description": "Addon oficial Rastro Plus que sobe um servidor MCP Streamable HTTP em 127.0.0.1 com autenticação Bearer no Vault e permissões granulares por escopo sobre workspaces, tarefas, timer, apontamentos, timeline Observar e addons.",
     "iconUrl": "https://www.rastrokit.dev/ui/temp-plugins-icons/mcp.png",
     "tags": [
       "mcp",
@@ -2412,8 +2412,8 @@
       "observer"
     ],
     "author": "Rastro",
-    "shortDescription": "DetecÃ§Ã£o de chamadas ao vivo e histÃ³rico de reuniÃµes Google Meet (multi-conta).",
-    "description": "Conecta mÃºltiplas contas Google (pessoal e Workspace) ao Rastro via OAuth2 PKCE, detecta chamadas do Google Meet ao vivo no navegador e enriquece o Observar com reuniÃµes do Google Calendar e Google Meet API.",
+    "shortDescription": "Detecção de chamadas ao vivo e histórico de reuniões Google Meet (multi-conta).",
+    "description": "Conecta múltiplas contas Google (pessoal e Workspace) ao Rastro via OAuth2 PKCE, detecta chamadas do Google Meet ao vivo no navegador e enriquece o Observar com reuniões do Google Calendar e Google Meet API.",
     "iconUrl": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/google-meet.png",
     "sourceUrl": "https://github.com/rastrokit/meet-addon",
     "homepage": "https://github.com/rastrokit/meet-addon#readme",
@@ -2500,7 +2500,7 @@
     ],
     "author": "Rastro",
     "shortDescription": "Captura local da janela ativa para sugerir blocos de apontamento no fechamento do dia.",
-    "description": "Addon oficial gratuito do Rastro que observa a janela ativa localmente, respeita eventos de ociosidade (AFK), agrupa micro-trocas e gera sugestÃµes revisÃ¡veis de apontamento.",
+    "description": "Addon oficial gratuito do Rastro que observa a janela ativa localmente, respeita eventos de ociosidade (AFK), agrupa micro-trocas e gera sugestões revisáveis de apontamento.",
     "iconUrl": "https://raw.githubusercontent.com/rastrokit/window-watcher-addon/main/src/icon.png",
     "sourceUrl": "https://github.com/rastrokit/window-watcher-addon",
     "homepage": "https://github.com/rastrokit/window-watcher-addon#readme",

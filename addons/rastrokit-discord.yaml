@@ -5,8 +5,8 @@ capabilities:
   - auth
   - observer
 author: Rastro
-shortDescription: Captura automÃƒÂ¡tica de chamadas de voz e presenÃƒÂ§a no Discord Desktop via IPC.
-description: Conector oficial Rastro Plus para sincronizar status do timer e gerar sugestÃƒÂµes automÃƒÂ¡ticas de apontamento ao encerrar chamadas de voz no aplicativo Discord Desktop via IPC nativo e OAuth2 PKCE.
+shortDescription: Captura automática de chamadas de voz e presença no Discord Desktop via IPC.
+description: Conector oficial Rastro Plus para sincronizar status do timer e gerar sugestões automáticas de apontamento ao encerrar chamadas de voz no aplicativo Discord Desktop via IPC nativo e OAuth2 PKCE.
 iconUrl: https://www.rastrokit.dev/ui/temp-plugins-icons/discord.png
 sourceUrl: https://github.com/rastrokit/discord-addon
 homepage: https://www.rastrokit.dev

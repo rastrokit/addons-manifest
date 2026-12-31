@@ -10,8 +10,8 @@ allowedDomains:
   - mirror.app.ahgora.com.br
   - www.ahgora.com.br
 author: Rastro
-shortDescription: IntegraÃƒÂ§ÃƒÂ£o de espelho de ponto com o MyAhgora para acompanhar batidas do dia e conciliar expediente vs. apontado.
-description: Addon oficial Rastro Plus que conecta na sessÃƒÂ£o web do MyAhgora (sem salvar senha nem usar localStorage) para sincronizar o espelho de ponto e cruzar expediente trabalhado com horas apontadas no Rastro.
+shortDescription: Integração de espelho de ponto com o MyAhgora para acompanhar batidas do dia e conciliar expediente vs. apontado.
+description: Addon oficial Rastro Plus que conecta na sessão web do MyAhgora (sem salvar senha nem usar localStorage) para sincronizar o espelho de ponto e cruzar expediente trabalhado com horas apontadas no Rastro.
 iconUrl: https://www.rastrokit.dev/ui/temp-plugins-icons/ahgora.png
 sourceUrl: https://github.com/rastrokit/my-ahgora-addon
 homepage: https://github.com/rastrokit/my-ahgora-addon#readme
