@@ -1,6 +1,6 @@
 id: rastrokit-link
 name: Rastro Link
-version: 0.1.9
+version: 0.2.0
 tier: plus
 capabilities:
   - observer
@@ -14,11 +14,19 @@ requiredApiVersion: '>=0.23.0'
 tags:
   - observer
   - plus
-downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-link/versions/0.1.9/download
-releaseDate: '2026-12-30'
+downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-link/versions/0.2.0/download
+releaseDate: '2027-01-01'
 changelog:
   - Release 0.1.0
 packages:
+  - version: 0.2.0
+    requiredApiVersion: '>=0.23.0'
+    releaseDate: '2027-01-01'
+    downloadUrl: https://rastro-api.rastrokit.workers.dev/catalog/plus-addons/rastrokit-link/versions/0.2.0/download
+    sha256: af3bca7a34dbe5e645c71afaede92ed3e560dfe98b627ffd3bfc577e797cbe34
+    size: 749740
+    changelog:
+      - Release 0.1.0
   - version: 0.1.9
     requiredApiVersion: '>=0.23.0'
     releaseDate: '2026-12-30'
@@ -99,5 +107,5 @@ packages:
     size: 669277
     changelog:
       - Release 0.1.0
-sha256: be1d44df5c488484336de82c1394c008ba258222d77454aff584f4ddda4d7b32
-size: 718603
+sha256: af3bca7a34dbe5e645c71afaede92ed3e560dfe98b627ffd3bfc577e797cbe34
+size: 749740
